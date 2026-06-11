@@ -1,0 +1,96 @@
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2c5364, #203a43, #0f2027);
+}
+
+.auth-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  width: 350px;
+  max-width: 90%;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.auth-card h2 {
+  margin-bottom: 20px;
+  color: #2c5364;
+}
+
+.auth-card input,
+.auth-card select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+  border-color: #2c5364;
+  box-shadow: 0 0 5px rgba(44, 83, 100, 0.3);
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2c5364;
+  color: white;
+  cursor: pointer;
+}
+
+.auth-card button:hover {
+  background: #1e3c47;
+}
+
+.auth-card button:disabled {
+  background: #999;
+}
+
+.switch-text {
+  margin-top: 15px;
+}
+
+.switch-text a {
+  color: #2c5364;
+  text-decoration: none;
+}
+
+.switch-text a:hover {
+  text-decoration: underline;
+}
+
+/* Messages */
+.message {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.message.success {
+  background: #e6f9f0;
+  color: #1b8a5a;
+  border: 1px solid #b7ebd3;
+}
+
+.message.error {
+  background: #fdecea;
+  color: #d93025;
+  border: 1px solid #f5c6cb;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
